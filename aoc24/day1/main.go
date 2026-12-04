@@ -28,4 +28,6 @@ func main() {
 	}
 	similarityScore := calculateSimilarityScore(lL2, rL2)
 	fmt.Printf("Task 2 - Similarity Score: %d\n", similarityScore)
+
+  ImprovedMain()
 }
